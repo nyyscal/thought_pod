@@ -1,8 +1,8 @@
 import CreatePost from "@/components/CreatePost";
 import FollowerList from "@/components/FollowerList";
 import { currentUser } from "@clerk/nextjs/server";
-import RightSideBar from "@/components/RightSideBar";
-import LeftSideBar from "@/components/LeftSideBar";
+// import RightSideBar from "@/components/RightSideBar";
+// import LeftSideBar from "@/components/LeftSideBar";
 import PostCard from "@/components/PostCard";
 import { getPosts } from "@/actions/post.action";
 import { getDbUserId } from "@/actions/user.action";
